@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEWEMA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <img src="logo1.png" alt="Logo SEWEMA">
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="exercice1.html">Exercice 1</a></li>
+                <li><a href="exercice2.html">Exercice 2</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="presentation-section">
+        <h1>Centre de Formation Numérique SEWEMA</h1>
+        <p>Bienvenue sur la plateforme officielle de SEWEMA. Nous formons les professionnels de demain aux métiers du numérique, du développement web, et de la technologie.</p>
+    </section>
+
+    <article class="cours-article">
+        <h2>Questions de Cours</h2>
+        
+        <table class="questions-table">
+            <thead>
+                <tr>
+                    <th>Questions</th>
+                    <th>Réponses</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>1. Donnez la structure de base d'un document HTML5.</strong></td>
+                    <td>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Titre&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>2. À quoi sert la propriété CSS <code>display: flex</code> ?</strong></td>
+                    <td>Elle active le modèle de boîte élastique (Flexbox), permettant d'aligner et de distribuer l'espace entre les éléments d'un conteneur de manière fluide et responsive.</td>
+                </tr>
+                <tr>
+                    <td><strong>3. Citez trois balises HTML utilisées dans les formulaires.</strong></td>
+                    <td>
+                        <ul>
+                            <li><code>&lt;input&gt;</code></li>
+                            <li><code>&lt;textarea&gt;</code></li>
+                            <li><code>&lt;button&gt;</code></li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>4. Que produit le code suivant : <code>&lt;h1 style="color:red;"&gt;Bienvenue&lt;/h1&gt;</code></strong></td>
+                    <td>Il affiche un titre de niveau 1 principal avec le texte "Bienvenue" coloré en rouge.</td>
+                </tr>
+                <tr>
+                    <td><strong>5. Expliquez la différence entre : id et class</strong></td>
+                    <td>Un <code>id</code> est un identifiant unique attribué à un seul élément par page, tandis qu'une <code>class</code> peut être réutilisée sur plusieurs éléments pour leur appliquer le même style.</td>
+                </tr>
+                <tr>
+                    <td><strong>6. Quelle propriété CSS permet de :<br>a) changer la couleur du texte ?<br>b) changer la couleur de fond ?</strong></td>
+                    <td>
+                        a) <code>color</code><br>
+                        b) <code>background-color</code>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>7. À quoi sert l'attribut href dans une balise <code>&lt;a&gt;</code> ?</strong></td>
+                    <td>Il sert à indiquer l'URL ou la cible du lien hypertexte vers lequel l'utilisateur sera redirigé.</td>
+                </tr>
+                <tr>
+                    <td><strong>8. Quelle est la différence entre : une balise bloc (block) et une balise en ligne (inline). Donnez un exemple pour chaque cas.</strong></td>
+                    <td>
+                        <ul>
+                            <li><strong>Block :</strong> Occupe toute la largeur disponible et commence sur une nouvelle ligne (Ex: <code>&lt;div&gt;</code>, <code>&lt;p&gt;</code>).</li>
+                            <li><strong>Inline :</strong> Ne prend que la largeur de son contenu et reste sur la même ligne (Ex: <code>&lt;span&gt;</code>, <code>&lt;strong&gt;</code>).</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>9. Quel est le rôle des balises suivantes : <code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code></strong></td>
+                    <td>
+                        <ul>
+                            <li><code>&lt;html&gt;</code> : Encapsule tout le contenu de la page web.</li>
+                            <li><code>&lt;head&gt;</code> : Contient les métadonnées et les configurations non visibles (titre, encodage, liens CSS).</li>
+                            <li><code>&lt;body&gt;</code> : Contient la partie visible du site web par l'utilisateur.</li>
+                        </ul>
+                    </td>
+                </tr>
+                <tr>
+                    <td><strong>10. Définissez les termes suivants : HTML et CSS.</strong></td>
+                    <td>
+                        <ul>
+                            <li><strong>HTML :</strong> Langage de balisage utilisé pour structurer le contenu d'une page web.</li>
+                            <li><strong>CSS :</strong> Langage de feuilles de style utilisé pour gérer la présentation et le design du contenu HTML.</li>
+                        </ul>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </article>
+
+    <section class="gallery-section">
+        <h2>Galerie SEWEMA</h2>
+        <div class="gallery-container">
+            <div class="gallery-item"><img src="profils1.jpg" alt="Formation 1"></div>
+            <div class="gallery-item"><img src="profils2.jpg" alt="Formation 2"></div>
+            <div class="gallery-item"><img src="Profils3.jpg" alt="Formation 3"></div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Centre SEWEMA. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
